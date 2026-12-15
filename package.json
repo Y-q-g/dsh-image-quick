@@ -1,0 +1,40 @@
+{
+  "name": "dsh-image-quick",
+  "version": "0.1.0",
+  "description": "Text-to-image tool for DeepSeek Harness via any OpenAI-compatible images/generations endpoint (default: SiliconFlow).",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "test",
+    "PUBLISHING.md"
+  ],
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.1-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "image-generation",
+    "text-to-image",
+    "siliconflow",
+    "openai-compatible"
+  ],
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  }
+}
