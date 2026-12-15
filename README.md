@@ -11,17 +11,16 @@ DeepSeek Harness 原生图片生成插件：注册 `image_quick_gen(prompt, size
 
 ## 安装
 
-## 安装
 
-还没发布到 npm，先走 GitHub：
-
-​bash
+​```bash
 dsh plugin --profile <profile> add https://github.com/Y-q-g/dsh-image-quick/releases/download/v0.1.0/dsh-image-quick-0.1.0.tgz
+​```
 
 或者把仓库下下来，在仓库目录里：
 
-​bash
+​```bash
 dsh plugin --profile <profile> add .
+​```
 
 安装完成后重启 DSH，工具列表里会出现 `image_quick_gen`。
 
